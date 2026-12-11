@@ -1,0 +1,14 @@
+h1{
+    color:darkslateblue
+}
+body{
+    font-family: "Google Sans", sans-serif; 
+}
+h1{
+    font-style: italic;
+    text-decoration: underline;
+    text-shadow:3px 3px darkmagenta;
+}
+p{
+  transform: rotate(2deg);  
+}
